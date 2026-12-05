@@ -1,18 +1,18 @@
 {
   "product": "Autofy",
-  "version": "2.5.1",
-  "date": "2026-11-25",
-  "notes": "Correção: o aviso de erro do Miwra (por exemplo, 401) some sozinho quando a conexão volta, e salvar um cookie novo confere a conexão de verdade.",
+  "version": "2.5.2",
+  "date": "2026-12-05",
+  "notes": "Autoclick: liga a chave Adicionar rótulo de IA antes de Postar em cada Reel.",
   "packages": {
     "mac": {
-      "file": "Autofy-Mac-2.5.1.zip",
-      "size": 3875059,
-      "sha256": "2cadbda977195c7e9595aee3a4a9ee609b5b41ebfaa96286f7a13d127a5f21b0"
+      "file": "Autofy-Mac-2.5.2.zip",
+      "size": 3875624,
+      "sha256": "f6656dfafaef09d62c4a5d6fcb47d7f13cc0c1390ab09659466aec14c6746823"
     },
     "windows": {
-      "file": "Autofy-Windows-2.5.1.zip",
-      "size": 3817434,
-      "sha256": "d87710e253501503f4e867810bc821c5d9b2659eac0f19852167c72103fc7169"
+      "file": "Autofy-Windows-2.5.2.zip",
+      "size": 3817996,
+      "sha256": "bcdf84d5c40f851fd97bbdec89c03dfbc68ab98fedc6db7306e5532526fcc14b"
     }
   }
 }
