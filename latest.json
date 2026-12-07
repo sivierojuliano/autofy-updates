@@ -1,18 +1,18 @@
 {
   "product": "Autofy",
-  "version": "2.5.2",
-  "date": "2026-12-05",
-  "notes": "Autoclick: liga a chave Adicionar rótulo de IA antes de Postar em cada Reel.",
+  "version": "2.5.3",
+  "date": "2026-12-07",
+  "notes": "Postar por API: os Reels saem com o rótulo de IA (is_ai_generated).",
   "packages": {
     "mac": {
-      "file": "Autofy-Mac-2.5.2.zip",
-      "size": 3875624,
-      "sha256": "f6656dfafaef09d62c4a5d6fcb47d7f13cc0c1390ab09659466aec14c6746823"
+      "file": "Autofy-Mac-2.5.3.zip",
+      "size": 3875919,
+      "sha256": "6d66b8ec1a5f08148943660d8c3d0b9caa0908d915736b6396375514e3794f9b"
     },
     "windows": {
-      "file": "Autofy-Windows-2.5.2.zip",
-      "size": 3817996,
-      "sha256": "bcdf84d5c40f851fd97bbdec89c03dfbc68ab98fedc6db7306e5532526fcc14b"
+      "file": "Autofy-Windows-2.5.3.zip",
+      "size": 3818290,
+      "sha256": "2c117bc8b5754e2be06719a25dab7c6c1cab222b5b30ed51cd28d4acd1967410"
     }
   }
 }
