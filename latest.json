@@ -1,18 +1,18 @@
 {
   "product": "Autofy",
-  "version": "2.5.3",
-  "date": "2026-12-07",
-  "notes": "Postar por API: os Reels saem com o rótulo de IA (is_ai_generated).",
+  "version": "2.6.0",
+  "date": "2026-12-08",
+  "notes": "ED LT e ED HT: o Autofy reconhece os dois produtos do Miwra, com descrição e comentário próprios em todas as telas de postagem e filtros por produto.",
   "packages": {
     "mac": {
-      "file": "Autofy-Mac-2.5.3.zip",
-      "size": 3875919,
-      "sha256": "6d66b8ec1a5f08148943660d8c3d0b9caa0908d915736b6396375514e3794f9b"
+      "file": "Autofy-Mac-2.6.0.zip",
+      "size": 3879575,
+      "sha256": "a324ea48baafcd4f4e59c319cbec26335c38acb112a27a84862d7e1178d02485"
     },
     "windows": {
-      "file": "Autofy-Windows-2.5.3.zip",
-      "size": 3818290,
-      "sha256": "2c117bc8b5754e2be06719a25dab7c6c1cab222b5b30ed51cd28d4acd1967410"
+      "file": "Autofy-Windows-2.6.0.zip",
+      "size": 3821952,
+      "sha256": "863fa85dfcdfc7fab6e651dfc413964d585fc8826f8b0006d99dc0a67c07d02f"
     }
   }
 }
